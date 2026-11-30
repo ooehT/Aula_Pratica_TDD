@@ -1,10 +1,10 @@
-class Dollar extends Money {
+class Franc extends Money {
 
-    Dollar(int amount) {
+    Franc(int amount) {
         this.amount = amount;
     }
 
-    Dollar times(int multiplier) {
-        return new Dollar(amount * multiplier);
+    Money times(int multiplier) {
+        return new Franc(amount * multiplier);
     }
 }
